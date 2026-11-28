@@ -19,11 +19,9 @@ def get_league():
     except Exception as e:
         kind = type(e).__name__
         if kind == "ESPNAccessDenied":
-            raise SystemExit("ESPN denied access. Your espn_s2 and SWID cookies have probably "
-                             "expired. Log in to ESPN, copy fresh values into .env, and rerun.")
+            raise SystemExit("ESPN denied access. Your espn_s2 and SWID cookies have probably expired. Log in to ESPN, copy fresh values into .env, and rerun.")
         if kind == "ESPNInvalidLeague":
-            raise SystemExit("ESPN could not find that league. Check ESPN_LEAGUE_ID and "
-                             "ESPN_YEAR in .env.")
+            raise SystemExit("ESPN could not find that league. Check ESPN_LEAGUE_ID and ESPN_YEAR in .env.")
         raise
 
 
