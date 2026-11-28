@@ -9,9 +9,9 @@ MVP:
   - Pull the top free agents and compare against weakest roster players
   - Suggest an add/drop only when the swap clears a minimum level
   - Print the results as a readable markdown file
-  - Run on a schedule through Bash
 
 Future Plans:
+  - Run on a schedule through Bash
   - Test lineup builder and add/drop logic with fake player data
   - Final write up and presentation of project
 
